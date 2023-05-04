@@ -1,0 +1,46 @@
+body{
+    margin:0;
+    padding:0;
+    background-color: #f8f9fa !important;
+    font-style:"normal";
+    font-family: 'Montserrat', sans-serif;
+  
+}
+
+.nav-custom-fonts{
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 23px;
+    line-height: 24px;
+    letter-spacing: 2px;
+    color: #292B2E;
+}
+
+ .rectangle{
+ 
+    width: 27px;
+    height: 9px;
+    background: linear-gradient(96.34deg, #E537B9 0%, #C040DF 100%);
+    border-radius: 4.5px;
+}
+.main-title{
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 32px;
+    color: #252B42;
+    margin-top:32px;
+}
+.sub-title{
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    color: #858585;
+}
+
+img {
+ max-height:70vh;
+}
